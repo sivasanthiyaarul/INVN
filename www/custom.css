@@ -1,0 +1,46 @@
+/**************************************/
+        /** App framework **/
+/*************************************/
+/* Adjust the size of shiny alert */
+.swal2-popup {font-size:0.85rem !important;}
+
+body {
+  color: #440E03; 
+  font-family: Roboto Regular, Helvetica, Arial, sans-serif;
+  font-size: 15px !important; 
+}
+
+.sidebar-light-primary .nav-sidebar .nav-item .nav-link.active {
+       background-color: #440E03 !important;
+       color: white !important;
+}
+       
+.card-primary:not(.card-outline) .card-header {
+       background-color:  #440E03 ;
+}       
+       
+.action-button.bttn-simple.bttn-sm.bttn-primary.shiny-bound-input.has-popover,
+.btn.btn-primary.action-button.dropdown-toggle.btn-sm.shiny-bound-input,
+.action-button.bttn.bttn-simple.bttn-sm.bttn-primary.shiny-bound-input {
+         background: #F54927;   /* changed to red */
+         color:#440E03;
+         outline-style: solid;
+         outline-width: thin;
+}
+
+.nav-link.active {
+  background-color:#F54927 !important;  /* changed to red */
+  color:#440E03 !important;
+  font-weight: bolder;
+}
+
+button { background:#F54927; }  /* changed to red */
+
+.nav-link {
+  color:#440E03;
+  font-weight: bolder;
+}
+
+.card-title {
+  font-size: 15px;
+}

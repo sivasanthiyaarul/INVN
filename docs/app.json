@@ -1,1 +1,0 @@
-[{"name":"app.R","content":"library(shiny)\r\n\r\nui <- fluidPage(\r\n  titlePanel(\"Shinylive R Example\"),\r\n  sliderInput(\"n\", \"Choose a number\", 0, 100, 50),\r\n  textOutput(\"txt\")\r\n)\r\n\r\nserver <- function(input, output, session) {\r\n  output$txt <- renderText({\r\n    paste(\"You selected\", input$n)\r\n  })\r\n}\r\n\r\nshinyApp(ui, server)\r\n","type":"text"}]
